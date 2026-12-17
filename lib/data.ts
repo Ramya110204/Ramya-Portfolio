@@ -2,7 +2,7 @@ export const profile = {
   name: "Ramya Arjunan",
   initials: "RA",
   role: "Aspiring Full Stack Developer",
-  location: "Coimbatore, Tamil Nadu, India",
+  location: "Pudukkottai, Tamil Nadu, India",
   email: "ramyaarjun1102@gmail.com",
   phone: "+91 9361909557",
   linkedin: "https://www.linkedin.com/in/ramya-arjunan-052551292",

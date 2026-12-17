@@ -4,7 +4,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Ramya A | Full Stack Developer",
-  description: "Portfolio of Ramya A, Computer Science postgraduate and aspiring Full Stack Developer based in Coimbatore, India.",
+  description: "Portfolio of Ramya A, Computer Science postgraduate and aspiring Full Stack Developer based in Pudukkottai, India.",
 };
 
 export const viewport: Viewport = {
