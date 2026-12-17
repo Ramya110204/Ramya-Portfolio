@@ -208,7 +208,7 @@ export default function Home() {
               <span className="gradient-text">Thoughtful Interfaces</span>
             </h2>
             <p>
-              I&apos;m <strong>{profile.name}</strong>, a developer based in Pudukkottai, currently
+              I&apos;m <strong>{profile.name}</strong>, a developer based in Coimbatore, currently
               pursuing an <strong>M.Sc in Computer Science</strong> at PSG College of Arts &amp;
               Science. My interests include full-stack development, Python applications, and clean
               UI/UX design.
